@@ -1,0 +1,12 @@
+{
+  "name": "udpserver",
+  "version": "1.0.0",
+  "description": "miniOrange RADIUS Utility - UDP listener on port 1814 + HTTP UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "miniOrange",
+  "license": "ISC"
+}
